@@ -1,0 +1,3 @@
+Welcome to the omnium_sanctorum_angliae wiki!
+
+True to the name, all the saints used as entities for my dissertation project on early medieval English relic lists are stored here. It's basically a sort of informal 'saint database' that makes it easier for me to identify and track saints, their feast days, and enough of their hagiography that they can be identified in a sensible manner even when feast day data or name data is sketchy.  
